@@ -20,4 +20,4 @@
 
 
 
-[![Deploy to GitHub Pages](https://github.com/Kse09/HW_JS_DOM_Goblin/actions/workflows/deploy.yml/badge.svg)](https://github.com/Kse09/HW_JS_DOM_Goblin/actions/workflows/deploy.yml
+[![Deploy to GitHub Pages](https://github.com/Kse09/HW_JS_DOM_Goblin/actions/workflows/deploy.yml/badge.svg)](https://github.com/Kse09/HW_JS_DOM_Goblin/actions/workflows/deploy.yml)
