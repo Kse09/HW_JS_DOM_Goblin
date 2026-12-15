@@ -1,10 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #222;
+  color: #fff;
+  cursor: url('./img/hammer.png') 16 16, auto; /* custom-курсор */
+}
+
+.hud {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+  font-size: 20px;
+}
+
 .game-board {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   width: 400px;
   height: 400px;
-  margin: 50px auto;
+  margin: 0 auto;
   background-color: #8b4513;
   padding: 10px;
   border-radius: 10px;
@@ -14,7 +30,7 @@
   background-color: #654321;
   border-radius: 5px;
   position: relative;
-  cursor: pointer;
+  cursor: url('./img/hammer.png') 16 16, pointer;
 }
 
 .goblin {
@@ -24,4 +40,12 @@
   position: absolute;
   top: 0;
   left: 0;
+  pointer-events: none; /* чтобы клик шёл по ячейке, а не по картинке */
+}
+
+#start-btn {
+  margin-top: 20px;
+  padding: 10px 30px;
+  font-size: 18px;
+  cursor: url('./img/hammer.png') 16 16, pointer;
 }
