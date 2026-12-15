@@ -7,9 +7,9 @@ module.exports = {
   entry: './src/index.js',
   output: {
     filename: 'bundle.js',
-    path: path.resolve(__dirname, 'dist'),
-    clean: true,
-     publicPath: process.env.NODE_ENV === 'production' ? '/HW_JS_DOM_Goblin/' : '/',
+  path: path.resolve(__dirname, 'dist'),
+  clean: true,
+  publicPath: '/HW_JS_DOM_Goblin/',
   },
   devServer: {
     static: './dist',
